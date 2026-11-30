@@ -19,7 +19,7 @@
 - 홈페이지에 표시할 때는 현재 상태에 맞는 `preprints` 또는 `publications`에 서지 정보를 기록한다. 게재 승인이 확인되면 기존 프리프린트 항목을 출판 목록으로 옮긴다. arXiv 링크는 유지한다. `{arxiv_id}`는 식별 번호를 포함한 arXiv 링크, `{arxiv}`와 `{journal}`은 각각 원래의 짧은 링크 표기를 출력한다. 각 목록은 데이터 파일에 기록된 순서를 따른다.
 - `documents.entries`는 CV에 실을 항목과 분류를 지정한다. 한 논문의 학회 발표본과 학술지판 서지 정보가 다르면 각각 항목을 둔다. 홈페이지에 없는 준비 중 논문은 문서 항목만 둔다.
 - 저자 순서와 arXiv 주소는 문서에도 반영된다. 원본마다 제목의 대소문자나 수식 표기가 다르면 `documents.title`과 `documents.math`로 보존한다. CV의 투고 문구, 인용 연도 및 서지는 문서 항목에 기록한다. `citation_tex`에는 CV에 사용할 LaTeX 표기를 적는다.
-- 상태를 갱신할 때는 홈페이지와 CV의 분류·표기를 함께 확인한다. 2026-11-20에 저자가 Journal of Algebra의 게재 승인 메일 수신을 알렸다. 이에 따라 0-Schur 논문은 홈페이지 Publications와 CV의 Published/Accepted Papers에 각각 한 번만 싣는다. 권·호·쪽수·출판일은 확인된 뒤 추가한다.
+- 상태를 갱신할 때는 홈페이지와 CV의 분류·표기를 함께 확인한다. 0-Schur 논문은 2026-11-23에 출판사가 최종본 온라인 공개를 통지했다. 홈페이지 Publications와 CV의 Published/Accepted Papers에 각각 한 번만 싣고, 두 곳 모두 출판사가 등록한 권·쪽·서지 연도 및 영구 DOI를 사용한다. CV의 `citation_tex`에서도 `{journal}`로 공통 레코드의 출판사 링크를 참조할 수 있다.
 
 ## 로컬 빌드와 검수
 

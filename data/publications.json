@@ -1,14 +1,29 @@
 {
-  "folding": {
-    "title": "Folding of cluster algebras",
-    "authors": "Woo-Seok Jung and Se-jin Oh",
-    "arxiv": "https://arxiv.org/abs/2611.17677",
+  "similarity": {
+    "title": "Similarity maps and quantum twists on localized crystals",
+    "authors": "Woo-Seok Jung",
+    "arxiv": "https://arxiv.org/abs/2611.36491",
     "preprints": "{arxiv_id}, 2026.",
     "documents": {
       "entries": [
         {
           "section": "preprints",
           "year": 2026
+        }
+      ]
+    }
+  },
+  "folding": {
+    "title": "Folding of cluster algebras",
+    "authors": "Woo-Seok Jung and Se-jin Oh",
+    "arxiv": "https://arxiv.org/abs/2611.17677",
+    "preprints": "{arxiv_id}, 2026, submitted.",
+    "documents": {
+      "entries": [
+        {
+          "section": "preprints",
+          "year": 2026,
+          "cv_status": "Submitted."
         }
       ]
     }
@@ -46,19 +61,19 @@
     }
   },
   "schur": {
-    "title": "Representation Theory of 0-Schur Algebras and Related Categories",
+    "title": "Representation theory of 0-Schur algebras and related categories",
     "authors": "Woo-Seok Jung and Young-Tak Oh",
     "arxiv": "https://arxiv.org/abs/2509.26194",
-    "publications": "Journal of Algebra (accepted). {arxiv_id}",
+    "journal": "https://doi.org/10.1016/j.jalgebra.2026.10.030",
+    "publications": "Journal of Algebra, vol. 714, pp. 428–468, 2027. {journal}, {arxiv}",
     "documents": {
-      "title": "Representation theory of 0-Schur algebras and related categories",
       "math": {
         "0-Schur": "$0$-Schur"
       },
       "entries": [
         {
           "section": "accepted",
-          "citation_tex": "\\emph{Journal of Algebra}, accepted for publication.",
+          "citation_tex": "\\href{{journal}}{\\emph{Journal of Algebra}} \\textbf{714} (2027), 428--468.",
           "print_arxiv": true,
           "cv_arxiv_year": 2025
         }
@@ -177,17 +192,6 @@
         {
           "section": "accepted",
           "citation_tex": "\\emph{Linear Algebra and its Applications} \\textbf{472} (2015), 118--134."
-        }
-      ]
-    }
-  },
-  "similarity": {
-    "title": "Similarity maps and quantum twists on localized crystals",
-    "documents": {
-      "entries": [
-        {
-          "section": "preparation",
-          "year": 2026
         }
       ]
     }
