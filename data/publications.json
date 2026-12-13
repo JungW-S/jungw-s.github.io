@@ -3,12 +3,13 @@
     "title": "Similarity maps and quantum twists on localized crystals",
     "authors": "Woo-Seok Jung",
     "arxiv": "https://arxiv.org/abs/2611.36491",
-    "preprints": "{arxiv_id}, 2026.",
+    "preprints": "{arxiv_id}, 2026, submitted.",
     "documents": {
       "entries": [
         {
           "section": "preprints",
-          "year": 2026
+          "year": 2026,
+          "cv_status": "Submitted."
         }
       ]
     }
